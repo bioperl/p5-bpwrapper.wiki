@@ -1,5 +1,5 @@
 Welcome to the bp-utils (**B**io**P**erl-based Sequence **Util**ities) wiki !
-
+![bputils](http://diverge.hunter.cuny.edu/labwiki/File:Seq-util.png)
 # What is _bputils_?
 _bputils_ is a suite of Perl scripts that provide convenient command-line access to popular BioPerl methods. Designed as UNIX utilities, these tools aim to circumvent a constant need (and urge) to compose one-off BioPerl scripts for routine manipulations of sequences, alignments and trees.
 
