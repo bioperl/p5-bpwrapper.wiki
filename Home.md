@@ -1,4 +1,4 @@
-Welcome to the bp-utils (**B**io**P**erl-based Sequence **Util**ities) wiki!
+Welcome to the bp-utils (**B**io**P**erl-based Sequence **Util**ities) wiki !
 
 # What is _bputils_?
 _bputils_ is a suite of Perl scripts that provide convenient command-line access to popular BioPerl methods. Designed as UNIX utilities, these tools aim to circumvent a constant need (and urge) to compose one-off BioPerl scripts for routine manipulations of sequences, alignments and trees.
@@ -9,7 +9,7 @@ The initial release of _bputils_ consists of four inter-connected utilities:
 * **biopop**: a wrapper of Bio::PopGen (which can be converted from Bio::SimpleAlign; with additional methods)
 * **biotree**: a wrapper of Bio::tree (with additional methods)
 
-These utilities have been in development since 2002 in [[Main Page|the lab of Dr Weigang Qiu]] at Hunter College of the City University of New York. They are the main code base of the Qiu Lab, which specializes in microbial evolutionary genomics. They proved to be convenient, efficient, and popular among students and researchers passing through the lab. By releasing _bioutils_ as an Open Source tool (perhaps as a part of bioperl distribution), we hope to (1) share our tools and (2) invite other developers to join the effort of making BioPerl more accessible.
+These utilities have been in development since Fall 2002 in Dr Weigang Qiu's lab at Hunter College of the City University of New York. We welcome and encourage all developers to contribute **ANY** BioPerl-based utilities to this repository.
 
 ***
 
@@ -17,7 +17,3 @@ These utilities have been in development since 2002 in [[Main Page|the lab of Dr
 * [http://www.bioperl.org/wiki/Bioperl_scripts BioPerl scripts] (This is probably where these utilities will eventually be housed)
 * EMBOSS: [http://emboss.sourceforge.net/apps/ Official site]; [http://manuals.bioinformatics.ucr.edu/home/emboss a third-party manual]
 * NEWICK Utilities: [http://cegg.unige.ch/newick_utils Official website]; [http://www.ncbi.nlm.nih.gov/pubmed/20472542 A publication]
-
-# Live Demos
-
-# Basic Usage
