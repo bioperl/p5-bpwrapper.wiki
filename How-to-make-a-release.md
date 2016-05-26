@@ -1,6 +1,6 @@
 # Update version number
 
-Check `$VERSION` in lib/Bio/BPWrapper.pm`
+Check `$VERSION` in `lib/Bio/BPWrapper.pm`
 
 Then run:
 
