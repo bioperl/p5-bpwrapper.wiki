@@ -1,3 +1,18 @@
+=pod
+
+=for comment
+This file is shared by both BPWrapper.pod in the BPWrapper.pm after its __END__
+BPWrapper.pod is useful in the Github wiki:
+https://github.com/rocky/p5-bwrapper/wiki/BPWrapper
+where we can immediately see the results and others can contribute.
+
+=begin html
+
+<a href="https://travis-ci.org/rocky/p5-bpwrapper"><img src="https://travis-ci.org/rocky/p5-bpwrapper.png"></a>
+
+=end html
+
+
 =head1 Name
 
 Bio::BPWrapper -- command-line utilities for L<Bio::Perl>
