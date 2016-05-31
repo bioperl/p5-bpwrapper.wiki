@@ -33,8 +33,6 @@ consist of I<only> wrapper calls.
 
 Print a brief help message and exit.
 
-Usage: bioseq -h
-
 =item --man (but not "-m")
 
 Print the manual page and exit.
@@ -45,7 +43,7 @@ Base or AA composition. A wrapper for L<Bio::Tools::SeqStats#count_monomers>
 
 =item --delete, -d 'tag:value' <input_file>
 
-Delete a sequence or a comma-separated list of sequences, eg,
+Delete a sequence or a comma-separated list of sequences, e.g.,
 
    -d 'id:foo'	    # by id
    -d 'order:2'	    # by order
@@ -59,21 +57,17 @@ Delete a sequence or a comma-separated list of sequences, eg,
 Retrieves a sequence from GenBank using the provided accession
 number. A wrapper for L<Bio::DB::GenBank-#get_Seq_by_acc>.
 
-=item --nogaps, -g
+=item --nogaps, -g <input_file>
 
 Remove gaps
-
-Usage: bioseq -g <input_file>
 
 =item --input, -i <input_file>
 
 Input file format. By default, this is 'fasta'. For Genbank format, use 'genbank'. For EMBL format, use 'embl'. Wrap Bio::SeqIO.
 
-=item --length, -l
+=item --length, -l <input_file>
 
 Print all sequence lengths. Wraps L<Bio::Seq#length>.
-
-Usage: bioseq -l <input_file>
 
 =item --numseq, -n.
 
