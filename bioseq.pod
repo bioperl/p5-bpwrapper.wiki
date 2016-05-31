@@ -9,9 +9,9 @@ B<bioseq> [C<-h> | C<--help> | --C<v> | C<--version>]
 B<bioseq> I<options> I<file>
 
 B<bioseq> is a command-line utility for common, routine sequence
-manipulations. Most methods are wrappers for Bio::Perl modules
-(L<Bio::Seq>, L<Bio::SeqIO>, L<Bio::SeqUtils>, and
-L<Bio::Tools::SeqStats>).
+manipulations. Most methods are wrappers for L<Bio::Perl> modules:
+L<Bio::Seq>, L<Bio::SeqIO>, L<Bio::SeqUtils>, and
+L<Bio::Tools::SeqStats>.
 
 =head1 DESCRIPTION
 
