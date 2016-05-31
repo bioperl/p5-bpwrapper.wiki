@@ -1,15 +1,15 @@
 =head1 NAME
 
-bioseq - FASTA sequence utility based on BioPerl.
+bioseq - FASTA sequence utility based on L<Bio::Perl>.
 
 =head1 SYNOPSIS
 
-B<bioseq> [options] I<fasta_file>
+B<bioseq> [C<-h> | C<--help> | --C<v> | C<--version>]
 
-=head1 SYNOPSIS
+B<bioseq> I<options> I<file>
 
 B<bioseq> is a command-line utility for common, routine sequence
-manipulations. Most methods are wrappers for BioPerl modules
+manipulations. Most methods are wrappers for Bio::Perl modules
 (L<Bio::Seq>, L<Bio::SeqIO>, L<Bio::SeqUtils>, and
 L<Bio::Tools::SeqStats>).
 
@@ -41,7 +41,7 @@ Print the manual page and exit.
 
 =item --composition, -c <input_file>
 
-Base or AA composition. A wrapper for C<Bio::Tools::SeqStats->count_monomers()>.
+Base or AA composition. A wrapper for L<Bio::Tools::SeqStats#count_monomers>
 
 =item --delete, -d 'tag:value' <input_file>
 
@@ -57,7 +57,7 @@ Delete a sequence or a comma-separated list of sequences, eg,
 =item --fetch, -f <genbank_accession>
 
 Retrieves a sequence from GenBank using the provided accession
-number. A wrapper for C<Bio::DB::GenBank->get_Seq_by_acc()>.
+number. A wrapper for L<Bio::DB::GenBank-#get_Seq_by_acc>.
 
 =item --nogaps, -g
 
@@ -71,7 +71,7 @@ Input file format. By default, this is 'fasta'. For Genbank format, use 'genbank
 
 =item --length, -l
 
-Print all sequence lengths. Wraps C<Bio::Seq->length()>.
+Print all sequence lengths. Wraps L<Bio::Seq#length>.
 
 Usage: bioseq -l <input_file>
 
@@ -102,35 +102,35 @@ Usage: bioseq -p 'tag:value' <input_file>
 
 =item --revcom | -r <input_file>
 
-Reverse complement. Wraps C<Bio::Seq->revcom()>.
+Reverse complement. Wraps L<Bio::Seq#revcom>.
 
 =item --subseq | -s 'beginning_index, ending_index' <input_file>
 
-Select substring (of the 1st sequence). Wraps C<Bio::Seq->subseq()>. For example:
+Select substring (of the 1st sequence). Wraps L<Bio::Seq#subseq>. For example:
 
    bioseq -s'20,80' <input_file> (or -s='20,80')
 
 =item --translate | -t [1|3|6] <input_file>
 
 Translate in 1, 3, or 6 frames. eg, -t1, -t3, or -t6. Wraps
-C<Bio::Seq->translate()>, C<Bio::SeqUtils->translate_3frames()>, and
-C<Bio::SeqUtils->translate_6frames()>.
+L<Bio::Seq#translate>, L<Bio::SeqUtils#translate_3frames>, and
+L<Bio::SeqUtils#translate_6frames>.
 
 =item --restrict | -x 'RE' <dna_fasta_file>
 
 Predicted fragments from digestion by a specified restriction
 enzyme. An input file with a single sequence is expected. A wrapper of
-C<Bio::Restriction::Analysis->cut()>.
+L<Bio::Restriction::Analysis#>cut>.
 
 =item --anonymize | -A 'number' <input_file>
 
 Replace sequence IDs with serial IDs 'n' characters long, including a
 leading 'S' (e.g., -A'5' gives S0001). Produces a sed script file with
 a '.sed' suffix that may be used with sed's '-f' argument. If the
-filename is '-', the sed file is named STDOUT.sed instead. The sed
-filename is specified on STDERR.
+filename is '-', the sed file is named C<STDOUT.sed> instead. The sed
+filename is specified on C<STDERR>.
 
-=item --break | -B <<input_file>
+=item --break | -B <input_file>
 
 Break into individual sequences, one sequence per file
 
@@ -153,7 +153,7 @@ Count and return the number of leading gaps in each sequence.
 =item --hydroB, -H
 
 Return the mean Kyte-Doolittle hydropathicity for protein sequences. A
-wrapper of C<Bio::Tools::SeqStats->hydrophobicity()>.
+wrapper of L<Bio::Tools::SeqStats#hydrophobicity>.
 
 =item --linearize, -L <input_file>
 
@@ -178,6 +178,8 @@ Usage: bioseq -V
 Remove stop codons (e.g., PAML input)
 
    bioseq -X <input_file>
+
+=back
 
 =head1 EXAMPLES
 
@@ -246,14 +248,19 @@ L<Github project wiki page|http://https://github.com/rocky/p5-BPWrapper>
 
 =over 4
 
-=item Yozen Hernandez <yzhernand at gmail dot com>
+=item *
+Yozen Hernandez <yzhernand at gmail dot com>
 
-=item Girish Ramrattan <gramratt at gmail dot com>
+=item *
+Girish Ramrattan <gramratt at gmail dot com>
 
-=item  Levy Vargas <levy dot vargas at gmail dot com>
+=item  *
+Levy Vargas <levy dot vargas at gmail dot com>
 
-=item  Weigang Qiu L<mailto:weigang@genectr.hunter.cuny.edu> (Maintainer)
+=item  *
+Weigang Qiu L<mailto:weigang@genectr.hunter.cuny.edu> (Maintainer)
 
-=item L<mailto:rocky@cpan.org>
+=item *
+L<mailto:rocky@cpan.org>
 
 =back
