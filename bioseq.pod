@@ -4,7 +4,7 @@ bioseq - FASTA sequence utility based on L<Bio::Perl>.
 
 =head1 SYNOPSIS
 
-B<bioseq> [C<-h> | C<--help> | --C<v> | C<--version>]
+B<bioseq> [C<-h> | C<--help> | --C<v> | C<--version> C<--man>]
 
 B<bioseq> I<options> I<file>
 
@@ -47,12 +47,12 @@ Base or AA composition. A wrapper for L<Bio::Tools::SeqStats#count_monomers>
 
 Delete a sequence or a comma-separated list of sequences, eg,
 
-   -d 'id:foo'	    by id
-   -d 'order:2'	    by order
-   -d 'length:n'	    by min length, where 'n' is length
-   -d 'ambig:x'	    by min % ambiguous base/aa, where 'x' is the %
-   -d 'id:foo,bar'    list by id
-   -d 're:REGEX'      using a regular expression (only one regex is expected)
+   -d 'id:foo'	    # by id
+   -d 'order:2'	    # by order
+   -d 'length:n     # by min length, where 'n' is length
+   -d 'ambig:x'	    # by min % ambiguous base/aa, where 'x' is the %
+   -d 'id:foo,bar'  # list by id
+   -d 're:REGEX'    # using a regular expression (only one regex is expected)
 
 =item --fetch, -f <genbank_accession>
 
