@@ -252,9 +252,8 @@ Girish Ramrattan <gramratt at gmail dot com>
 Levy Vargas <levy dot vargas at gmail dot com>
 
 =item  *
-Weigang Qiu L<mailto:weigang@genectr.hunter.cuny.edu> (Maintainer)
+L<Weigang Qiu | mailto:weigang@genectr.hunter.cuny.edu> (Maintainer)
 
 =item *
-L<mailto:rocky@cpan.org>
-
+Rocky Bernstein 
 =back
