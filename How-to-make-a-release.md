@@ -49,7 +49,7 @@ $ make dist
 ```
 
 Login to PAUSE at https://pause.perl.org/
-(You should already have an acount.
+(You should previously have set up a CPAN PAUSE account.)
 
 On the left-hand side is an upload button. That will allow you to choose a file on your computer.
 
