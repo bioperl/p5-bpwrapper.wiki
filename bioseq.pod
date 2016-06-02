@@ -236,6 +236,9 @@ L<Qui Lab wiki page|http://diverge.hunter.cuny.edu/labwiki/Bioutils>
 
 L<Github project wiki page|https://github.com/rocky/p5-BPWrapper>
 
+=item *
+L<bioaln>: a wrapper of L<Bio::SimpleAlign> and additional methods)
+
 =back
 
 =head1 CONTRIBUTORS
