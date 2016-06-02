@@ -508,7 +508,7 @@ L<Qui Lab wiki page|http://diverge.hunter.cuny.edu/labwiki/Bioutils>
 
 =item *
 
-L<Github project wiki page|http://https://github.com/rocky/p5-BPWrappers>
+L<Github project wiki page|https://github.com/rocky/p5-BPWrapper>
 
 =back
 
