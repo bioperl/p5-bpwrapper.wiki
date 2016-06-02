@@ -61,4 +61,6 @@ git tag release-${BPW_VERSION}
 git push --tags
 ```
 
-Update version in lib/Devel/Trepan.pm and lib/Devel/Trepan/Version.pm: add _01
+_Optional:_
+
+Update version in lib/Bio/BPWrapper.pm`: add _01 for testing branch
