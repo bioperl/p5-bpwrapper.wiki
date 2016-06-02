@@ -34,7 +34,7 @@ There are a few interconnected command-line scripts:
 
 a wrapper of BioPerl class L<Bio::Seq> with additional methods
 
-=item bioaln
+=item L<bioaln>
 
 a wrapper of L<Bio::SimpleAlign> which inherits I<Bio::Seq> and additional methods)
 
