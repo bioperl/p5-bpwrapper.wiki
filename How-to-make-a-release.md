@@ -26,7 +26,7 @@ $ git commit -m"Get ready for release $BPW_VERSION" .
 $ git push
 ```
 
-# Check goodness so foar
+# Check goodness so far
 
 Check Travis results.
 
