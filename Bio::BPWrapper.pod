@@ -52,7 +52,7 @@ These utilities have been in development since Fall 2002 in Dr Weigang Qiu's lab
 
 We welcome and encourage all developers to contribute any BioPerl-based utilities to this repository.
 
-=head2 See also:
+=head2 See also
 
 L<Bio::BPWrapper::AlnManipulations>, L<Bio::BPWrapper::PopManipulations>, L<Bio::BPWrapper::SeqManipulations>
 
