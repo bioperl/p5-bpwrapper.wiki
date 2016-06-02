@@ -218,7 +218,7 @@ or more FASTA-format file.
  bioseq -i'genbank' -F file.gb    # extract genbank [F]eatures to FASTA
  bioseq -x 'EcoRI' dna_fasta      # Fragments from restriction digest
 
-=head3  Examples involving Unix pipes:
+=head3  Examples involving Unix pipes
 
  bioseq -p'id:B31' dna_fasta | bioseq -g | bioseq -t1          # pick a seq, remove gaps, & translate
  bioseq -p'order:2' dna_fasta | bioseq -r | bioseq -s'10,20'   # pick the 2nd seq, rev-com it, & subseq
