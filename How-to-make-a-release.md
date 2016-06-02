@@ -52,7 +52,7 @@ Login to PAUSE at https://pause.perl.org/
 
 On the left-hand side is an upload button. That will allow you to choose a file on your computer.
 
-upload /src/external-vcs/Bio-BPWrapper-${BPW_VERSION}.tar.gz
+upload `/src/external-vcs/Bio-BPWrapper-${BPW_VERSION}.tar.gz`
 
 # Tag release: 
 ```console
@@ -63,4 +63,4 @@ git push --tags
 
 _Optional:_
 
-Update version in lib/Bio/BPWrapper.pm`: add _01 for testing branch
+Update version in `lib/Bio/BPWrapper.pm`: add _01 for testing branch
