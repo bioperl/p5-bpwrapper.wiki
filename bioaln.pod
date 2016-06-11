@@ -435,9 +435,7 @@ Make an uppercase alignment.
 
 =head2 --version, -V
 
-Print current release version of bp-utils.
-
-   bioaln -V
+Print current release version of this command and L<Bio::BPWrapper>.
 
 =head1 OTHER EXAMPLES
 
