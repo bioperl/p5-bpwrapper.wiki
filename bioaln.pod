@@ -1,3 +1,5 @@
+=encoding utf8
+
 =head1 NAME
 
 bioaln - Alignment utility based on L<Bio::Perl>
@@ -528,7 +530,7 @@ Girish Ramrattan <gramratt at gmail dot com>
 Che Martin <che dot l dot martin at gmail dot com>
 
 =item  *
-Yoezen Hernandez <yzhernand at gmail dot com>
+Yözen Hernández yzhernand at gmail dot com
 
 =item *
 Levy Vargas <levy dot vargas at gmail dot com>

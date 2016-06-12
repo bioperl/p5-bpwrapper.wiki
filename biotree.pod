@@ -1,3 +1,5 @@
+=encoding utf8
+
 =head1 NAME
 
 biotree - FASTA L<Bio::TreeIO> tools
@@ -130,7 +132,7 @@ L<Github project wiki page|https://github.com/rocky/p5-BPWrapper>
 =over 4
 
 =item  *
-Yoezen Hernandez <yzhernand at gmail dot com>
+Yözen Hernández yzhernand at gmail dot com
 
 =item *
 Pedro Pegan
