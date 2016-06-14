@@ -368,7 +368,7 @@ This functionality uses an implementation of Reservoir Sampling, based on the al
 
    bioaln -R 'n' <alignment_file>
 
-=head3:
+=head3
 
 For C<bioaln -R4 input.aln> where C<input.aln> contains
 
