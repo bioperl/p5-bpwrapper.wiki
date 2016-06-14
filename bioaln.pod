@@ -222,7 +222,7 @@ Extract perfectly conserved blocks (PCBs, gap excluded) from an alignment, each 
 
    bioaln -B <alignment_file>
 
-=head3:
+=head3
 
 With C<bioaln -B input.aln> on input:
 
