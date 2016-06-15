@@ -12,7 +12,7 @@ B<bioaln> [C<-h> | C<--help> | --C<v> | C<--version> C<--man>]
 
 =head1 DESCRIPTION
 
-B<bioaln> performs common, routine manipulations of sequence alignments. By default, B<bioaln> assumes that both the input and the output files are in CLUSTALW format so that multiple B<bioaln> runs can be chained with UNIX pipes. Upper-case options are less commonly used.
+B<bioaln> performs common, routine manipulations of sequence alignments. By default, B<bioaln> assumes that both the input and the output files are in CLUSTALW format so that multiple C<bioaln> runs can be chained with UNIX pipes. Upper-case options are less commonly used.
 
 =head2 OPTIONS
 
@@ -20,16 +20,20 @@ B<bioaln> performs common, routine manipulations of sequence alignments. By defa
 
 =item --avpid, -a
 
-Calculate the average percent identity of an alignment. Returns the value alone. Wrap Bio::SimpleAlign->average_percentage_identity().
+Calculate the average percent identity of an alignment. Returns the value alone.
 
-Usage: bioaln -a <alignment_file>
+Wraps L<Bio::SimpleAlign->average_percentage_identity() | Bio::SimpleAlign>.
 
 =item --bootstrap, -b
 
 Produced a bootstrapped alignment. Wrap Bio::Align::Utilities->bootstrap(). Note that only a single alignment is produced. To produce multiple bootstraped alignment, use BASH loop (see below)
 
-Usage: bioaln -b <alignment_file> (single bootstrapped alignment)
-Usage: for i in {1..10}; do bioaln -b foo.aln > foo.boot-$i.aln; done (10 bootstrapped alignments)
+Here is an example in bash:   	 
+
+   # 10 bootstrapped alignments
+   for i in {1..10}; do
+      bioaln -b foo.aln > foo.boot-$i.aln;
+   done 
 
 =item --codon-view, -c
 
@@ -68,7 +72,7 @@ Delete sequences based on their id. Option takes a comma-separated list of ids.
 
 =item --nogaps, -g
 
-Remove gaps (and returns an de-gapped alignment). Wrap Bio::SimpleAlign->remove_gaps();
+Remove gaps (and returns an de-gapped alignment). L<Wrap Bio::SimpleAlign>C<-&gt;remove_gaps()>;
 
    bioaln -g <alignment_file>
 
@@ -92,7 +96,7 @@ Go through all columns and change residues identical to the reference sequence t
 
 For C<bioaln -m input.aln>
 
-INPUT:
+For input:
 
  Seq1           ATGAATAAAAAGATATATAGCATAGAAGAATTAGTAGATAAA--ATAAGT
  Seq2           ATGAATAAAAAGATATACAGCATAGAAGAATTAATAGATAAACGATAAGC
@@ -102,7 +106,7 @@ INPUT:
  Seq6           ATGAATAAAAAAATATATAGCATAGAAGAATTAATAGACAAA--ATAAGT
                 ******** ** * *** *************** **** ***  *****
 
-OUTPUT:
+you get:
 
  Seq1           ATGAATAAAAAGATATATAGCATAGAAGAATTAGTAGATAAA--ATAAGT
  Seq2           .................C...............A........CG.....C
@@ -224,7 +228,7 @@ With C<bioaln -B input.aln> on input:
  Seq6           ATGAATAAAAAAATATATAGCATAGAAGAATTAATAGACAAA--ATAAGT
                 ******** ** * *** *************** **** ***  *****
 
-yhou get:
+you get:
 
  nuc.aln.slice-1.aln : file contents below. Site positions indicated after the '/'
 
