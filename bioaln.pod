@@ -2,7 +2,8 @@
 
 =head1 NAME
 
-bioaln - Alignment utility based on L<Bio::Perl>
+bioaln - L<Bio::Perl> Alignment utility wrappers for use L<Bio::AlignIO>,  L<Bio::SimpleAlign> and
+L<Bio::Align::Utilities> 
 
 =head1 SYNOPSIS
 
@@ -22,7 +23,7 @@ B<bioaln> performs common, routine manipulations of sequence alignments. By defa
 
 Calculate the average percent identity of an alignment. Returns the value alone.
 
-Wraps L<Bio::SimpleAlign->average_percentage_identity() | Bio::SimpleAlign>.
+Wraps L<C<Bio::SimpleAlign-E<gt>average_percentage_identity()> | Bio::SimpleAlign>.
 
 =item --bootstrap, -b
 
@@ -72,7 +73,7 @@ Delete sequences based on their id. Option takes a comma-separated list of ids.
 
 =item --nogaps, -g
 
-Remove gaps (and returns an de-gapped alignment). L<Wrap Bio::SimpleAlign>C<-&gt;remove_gaps()>;
+Remove gaps (and returns an de-gapped alignment). L<Wrap Bio::SimpleAlign>C<-E<gt>remove_gaps()>;
 
    bioaln -g <alignment_file>
 
