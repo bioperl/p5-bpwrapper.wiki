@@ -113,6 +113,24 @@ Walks along the tree starting from the specified OTU and prints the total distan
 
 =back
 
+=head3 Common Options
+
+=over 4
+
+=item --help, -h
+
+Print a brief help message and exit.
+
+=item --version, -V
+
+Print current release version of this command and exit.
+
+=item --man (but not "-m")
+
+Print the manual page and exit.
+
+=back
+
 =head1 SEE ALSO
 
 =over 4

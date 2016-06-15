@@ -29,14 +29,6 @@ consist of I<only> wrapper calls.
 
 =over 4
 
-=item --help, -h
-
-Print a brief help message and exit.
-
-=item --man (but not "-m")
-
-Print the manual page and exit.
-
 =item --composition, -c <input_file>
 
 Base or AA composition. A wrapper for L<Bio::Tools::SeqStats#count_monomers>
@@ -161,15 +153,29 @@ would generate"'BCDEA".
 
  bioseq -R 'number' <input_file>
 
-=item --version, -V
-
-Print current release version of this command and L<Bio::BPWrapper>.
-
 =item --removestop, -X
 
 Remove stop codons (e.g., PAML input)
 
    bioseq -X <input_file>
+
+=back
+
+=head3 Common Options
+
+=over 4
+
+=item --help, -h
+
+Print a brief help message and exit.
+
+=item --version, -V
+
+Print current release version of this command and exit.
+
+=item --man (but not "-m")
+
+Print the manual page and exit.
 
 =back
 

@@ -14,34 +14,30 @@ B<bioaln> [C<-h> | C<--help> | --C<v> | C<--version> C<--man>]
 
 B<bioaln> performs common, routine manipulations of sequence alignments. By default, B<bioaln> assumes that both the input and the output files are in CLUSTALW format so that multiple B<bioaln> runs can be chained with UNIX pipes. Upper-case options are less commonly used.
 
-=head1 OPTIONS
+=head2 OPTIONS
 
-=head2 --help, -h
+=over 4
 
-Print a brief help message and exit.
-
-=head2 --avpid, -a
+=item --avpid, -a
 
 Calculate the average percent identity of an alignment. Returns the value alone. Wrap Bio::SimpleAlign->average_percentage_identity().
 
 Usage: bioaln -a <alignment_file>
 
-=head2 --bootstrap, -b
+=item --bootstrap, -b
 
 Produced a bootstrapped alignment. Wrap Bio::Align::Utilities->bootstrap(). Note that only a single alignment is produced. To produce multiple bootstraped alignment, use BASH loop (see below)
 
 Usage: bioaln -b <alignment_file> (single bootstrapped alignment)
 Usage: for i in {1..10}; do bioaln -b foo.aln > foo.boot-$i.aln; done (10 bootstrapped alignments)
 
-=head2 --codon-view, -c
+=item --codon-view, -c
 
 Print a CLUSTALW-like alignment, but separated by codons. Intended for use with DNA sequences. Block-final position numbers are printed at the end of every alignment block at the point of wrapping, and block-initial counts appear over first nucleotide in a block.
 
 If invoked as --codon-view=n where n is some number, will print n codons per line. Other normally stackable options, such as -m, can be used alongside it. If piping through bioaln, ensure codon-view is used in the last invocation.
 
 Usage: bioaln -c <alignment_file>
-
-=head3 example
 
 For C<bioaln -c input_DNA.aln> when C<input_DNA.aln> contains:
 
@@ -64,39 +60,37 @@ you get:
   Seq5   ATG AAT AAA AAA ATA TAT AGC ATA GAA GAA TTA ATA GAC AAA ATA AGC
   Seq6   ATG AAT AAA AAA ATA TAT AGC ATA GAA GAA TTA ATA GAC AAA ATA AGT
 
-=head2 --delete, -d
+=item --delete, -d
 
 Delete sequences based on their id. Option takes a comma-separated list of ids.
 
    bioaln -d 'seq_id_1, seq_id_2, ... , seq_id_n' <alignment_file>
 
-=head2 --nogaps, -g
+=item --nogaps, -g
 
 Remove gaps (and returns an de-gapped alignment). Wrap Bio::SimpleAlign->remove_gaps();
 
    bioaln -g <alignment_file>
 
-=head2 --input, -i
+=item --input, -i
 
 Input file format (see Bio::AlignIO for supported formats). By default, this is 'clustalw'. Wrap Bio::AlignIO->new().
 
    bioaln -i 'format'
 
-=head2 --length, -l.
+=item --length, -l.
 
 Print alignment length. Wrap Bio::SimpleAlign->length().
 
    bioaln -l <alignment_file>
 
-=head2 --match, -m.
+=item --match, -m.
 
 Go through all columns and change residues identical to the reference sequence to be the match character, '.' Wrap Bio::SimpleAlign->match().
 
    bioaln -m <alignment_file>
 
-=head3 Example
-
-For bioaln -m input.aln
+For C<bioaln -m input.aln>
 
 INPUT:
 
@@ -117,31 +111,31 @@ OUTPUT:
  Seq5           ...........A.....................A....C...C......C
  Seq6           ...........A.....................A....C...........
 
-=head2 --numseq, -n
+=item --numseq, -n
 
 Get number of sequences in alignment.
 
    bioaln -n <alignment_file>
 
-=head2 --output, -o
+=item --output, -o
 
 Output file format (see Bio::AlignIO for supported formats). By default, this is 'clustalw'. Wrap Bio::AlignIO->new().
 
    bioaln -o 'format'
 
-=head2 --pick, -p
+=item --pick, -p
 
 Pick sequences based on their id. Option takes a comma-separated list of ids.
 
    bioaln -p 'seq_id_1, seq_id_2, ... , seq_id_n' <alignment_file>
 
-=head2 --refseq, -r
+=item --refseq, -r
 
 Change the reference sequence to be seq_id. Wrap Bio::SimpleAlign->set_new_reference().
 
    bioaln -r 'seq_id' <alignment_file>
 
-=head2 --slice, -s
+=item --slice, -s
 
 Get a slice of the alignment. Wrap Bio::SimpleAlign->slice() with improvements.
 
@@ -155,13 +149,11 @@ Using a '-' character in the first or second position defaults to the beginning 
 
 NOTE: --slice'-,x' (where x is '-' or a position) does NOT work. Use --slice='-,x' instead.
 
-=head2 --uniq, -u.
+=item --uniq, -u.
 
 Extract the alignment of unique sequences. Wrap Bio::SimpleAlign->uniq_seq().
 
    bioaln -u <alignment_file>
-
-=head3 Example
 
 For C<bioaln -u input.aln> where C<input.aln> contains:
 
@@ -194,19 +186,19 @@ you get:
  ST6                   ATGAATAAAAAAATATATAGCATAGAAGAATTAATAGACAAA--ATAAGT
                        ******** ** * *** *************** **** ***  *****
 
-=head2 --varsites, -v
+=item --varsites, -v
 
 Extracts variable sites. B<Used in conjunction with -g:> do not show sites with gaps in any sequence.
 
    bioaln -v <alignment_file>
 
-=head2 --window, -w
+=item --window, -w
 
 Calculate pairwise average sequence difference by windows (overlapping windows with fixed step of 1). Default value for window_size is 30.
 
    bioaln -w 'window_size'[default is 30] <alignment_file>
 
-=head2 --concat, -A
+=item --concat, -A
 
 Concatenate multiple alignments sharing the same set of unique IDs. This is normally used for concatenating individual gene alignments of the same set of samples to a single one for making a "supertree". Wrap Bio::Align::Utilities->cat().
 
@@ -216,13 +208,11 @@ or using wildcard to specify files:
 
    bioaln -A gene*.aln
 
-=head2 --conblocks, -B
+=item --conblocks, -B
 
 Extract perfectly conserved blocks (PCBs, gap excluded) from an alignment, each to a new clustalw file. Default minimum length of PCB is 6 sites.
 
    bioaln -B <alignment_file>
-
-=head3
 
 With C<bioaln -B input.aln> on input:
 
@@ -265,13 +255,11 @@ yhou get:
  Seq6/40-47            AAAATAAG
                        ********
 
-=head2 --consensus, -C
+=item --consensus, -C
 
 Add a consensus sequence to the end of the alignment with a certain threshold percent and id Consensus_<percent>. By default percent is 50. Wrap Bio::SimpleAlign->consensus_string().
 
    bioaln -C 'percent' <alignment_file>
-
-=head3 Example
 
 For C<bioaln -C '90' input.aln> where C<input.aln> contains:
 
@@ -294,19 +282,17 @@ you get
  Consensus_90          MN?K?YSIEEL?DKISMPVVAY?GEAKSFLREALE?AKNK
                        ** * ****** ********** ************ ****
 
-=head2 --dna2pep, -D
+=item --dna2pep, -D
 
 Turn a CDS alignment to a corresponding protein alignment. Wrap Bio::Align::Utilities->dna_to_aa_aln().
 
    bioaln -D <cds_alignment>
 
-=head2 --erasecol, -E
+=item --erasecol, -E
 
 Remove columns with gap in designated sequence.
 
    bioaln -E 'seq_id' <alignment_file>
-
-=head3 Example
 
 For C<bioaln -E 'Seq5' input.aln> where C<input.aln> contains:
 
@@ -328,37 +314,37 @@ you get output:
  Seq6           ATGAATAAAAAAATATATAGCATAGAAGAATTAATAGACAAA-ATAAGT
                 ******** ** * *** *************** **** *** *****
 
-=head2 --noflatname, -F
+=item --noflatname, -F
 
 By default, sequence names do not contain 'begin-end'. This option turns ON 'begin-end' naming. Wrap Bio::SimpleAlign->set_displayname_flat().
 
    bioaln -F <alignment_file>
 
-=head2 --aln-index, -I
+=item --aln-index, -I
 
 Identify aligned position of a residue. Wrap Bio::SimpleAlign->column_from_residue_number().
 
    bioaln -I 'seq_id,position' <alignment_file>
 
-=head2 --listids, -L
+=item --listids, -L
 
 List all sequence ids.
 
    bioaln -L <alignment_file>
 
-=head2 --permute-states, -M
+=item --permute-states, -M
 
 Generate an alignment with randomly permuted residues at each site. This operation removes phylogenetic signal among aligned sequences, if there is any in the original alignment. This is the basis of the Permutation Trail Prob (PTP) test of tree-ness of an alignment.
 
    bioaln -M <alignment_file>
 
-=head2 --pep2dna, -P
+=item --pep2dna, -P
 
 Align CDS sequences according to their corresponding protein alignment. Wrap Bio::Align::Utilities->aa_to_dna_aln().
 
    bioaln -P 'unaligned_cds.fas' <protein_alignment>
 
-=head2 --resample, -R
+=item --resample, -R
 
 Picks n random sequences from input alignment and produces a new alignment consisting of those sequences.
 
@@ -367,8 +353,6 @@ If n is not given, default is the number of sequences in alignment divided by 2,
 This functionality uses an implementation of Reservoir Sampling, based on the algorithm found here: http://blogs.msdn.com/b/spt/archive/2008/02/05/reservoir-sampling.aspx
 
    bioaln -R 'n' <alignment_file>
-
-=head3
 
 For C<bioaln -R4 input.aln> where C<input.aln> contains
 
@@ -388,13 +372,11 @@ you get:
  Seq6                  MNKKIYSIEELVDKISMPVVAYSGEAKSFLREALEYAKNK
                        **** ******:***********************:****
 
-=head2 --shuffle-sites, -S
+=item --shuffle-sites, -S
 
 Make a shuffled (not bootstraped) alignment. This operation randomizes alignment columns. It is used for testing the signficance of long-runs of conserved sites in an alignment (e.g., conserved intergenic spacers [IGSs]).
 
    bioaln -S <alignment_file>
-
-=head3 Example
 
 For bioaln -S input.aln
 
@@ -418,23 +400,41 @@ OUTPUT:
  Seq6                  VIEELKYEKAAEAFVPNISEDASGKIRLKLMSVKSYKMYN
                        **************:********** *******::***:*
 
-=head2 --third-sites, -T
+=item --third-sites, -T
 
 Generate an alignment of every-third (mostly synonymous) bases (assuming a CDS alignment).
 
    bioaln -T <alignment_file>
 
-=head2 --uppercase, -U
+=item --uppercase, -U
 
 Make an uppercase alignment.
 
    bioaln -U <alignment_file>
 
-=head2 --version, -V
+=back
+
+=head3 Common Options
+
+=over 4
+
+=item --help, -h
+
+Print a brief help message and exit.
+
+=item --version, -V
+
+Print current release version of this command and exit.
+
+=item --man
+
+Print the manual page and exit.
+
+=back
 
 Print current release version of this command and L<Bio::BPWrapper>.
 
-=head1 OTHER EXAMPLES
+=head1 EXAMPLES
 
 =head2 Alignment descriptors
 
