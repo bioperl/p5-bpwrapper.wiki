@@ -42,8 +42,6 @@ Print a CLUSTALW-like alignment, but separated by codons. Intended for use with 
 
 If invoked as --codon-view=n where n is some number, will print n codons per line. Other normally stackable options, such as -m, can be used alongside it. If piping through bioaln, ensure codon-view is used in the last invocation.
 
-Usage: bioaln -c <alignment_file>
-
 For C<bioaln -c input_DNA.aln> when C<input_DNA.aln> contains:
 
  Seq1   ATGAATAAAAAGATATACAGCATAGAAGAATTAATAGATAAAATAAGC
@@ -73,7 +71,7 @@ Delete sequences based on their id. Option takes a comma-separated list of ids.
 
 =item --nogaps, -g
 
-Remove gaps (and returns an de-gapped alignment). L<Wrap Bio::SimpleAlign>C<-E<gt>remove_gaps()>;
+Remove gaps (and returns an de-gapped alignment). Wrap L<C<Bio::SimpleAlign>-E<gt>remove_gaps() | Bio::SimpleAlign>.
 
    bioaln -g <alignment_file>
 
