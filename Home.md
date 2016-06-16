@@ -1,19 +1,43 @@
-Welcome to the Bio::BPWrapper, functions that wrap Bio::Perl. See [this page](http://diverge.hunter.cuny.edu/labwiki/Bioutils) for more information.
+Here we have command-line utilities for popular
+[BioPerl](https://metacpan.org/pod/Bio::Perl) classes.
 
-# What is this? 
-Here we have is a suite of Perl scripts that provide convenient command-line access to popular BioPerl methods. Designed as UNIX utilities, these tools aim to circumvent a constant need (and urge) to write one-off BioPerl scripts for routine manipulations of sequences, alignments and trees. And, of course, command-line tools are super-fast ways for data manipulation and exploration (Read this O'Reilly Book for virtues of command-line tools: [Data Science at Command Line by Jeroen Janssens](http://www.oreilly.com/pub/e/3115)).
+Specifically:
 
-The initial release of _bputils_ consists of four interconnected utilities:
-* **bioseq**: a wrapper of BioPerl class Bio::Seq (with additional methods)
-* **bioaln**: a wrapper of Bio::SimpleAlign (which inherits Bio::Seq; with additional methods)
-* **biopop**: a wrapper of Bio::PopGen (which can be converted from Bio::SimpleAlign; with additional methods)
-* **biotree**: a wrapper of Bio::tree (with additional methods)
+* bioaln: [`Bio::SimpleAlign`](https://metacpan.org/pod/Bio::SimpleAlign) with additional methods
+* biopop: [`Bio::PopGen`](https://metacpan.org/pod/Bio::PopGen) which can be converted from `Bio::SimpleAlign`; and additional methods
+* bioseq:  [`Bio::Seq`](https://metacpan.org/pod/Bio::Seq) with additional methods
+* biotree: [`Bio::Tree`](https://metacpan.org/pod/Bio::Seq) with additional methods
 
-These utilities have been in development since Fall 2002 in Dr Weigang Qiu's lab at Hunter College of the City University of New York. We welcome and encourage all developers to contribute **ANY** BioPerl-based utilities to this repository.
+The motivation is to allow BioPerl users from writing full-blown
+scripts for routine manipulations of sequences, alignments, trees, and
+others. For common operations of sequences and alignments,
+Bio::BPWrapper makes it easy to create workflows with a single BASH
+script containing a combination command-line calls: no Perl or BioPerl
+coding is necessary.
 
-***
+Internally, the programs follow a "Wrap, don't Write" design
+principle. That is, we have full faith in the robustness of the
+BioPerl development framework. As such, methods here should all be
+wrappers to BioPerl methods so that exceptions can be handled properly
+by BioPerl.
 
-# Other Unix utilities for genomics
-* [http://www.bioperl.org/wiki/Bioperl_scripts BioPerl scripts] (This is probably where these utilities will eventually be housed)
-* EMBOSS: [http://emboss.sourceforge.net/apps/ Official site]; [http://manuals.bioinformatics.ucr.edu/home/emboss a third-party manual]
-* NEWICK Utilities: [http://cegg.unige.ch/newick_utils Official website]; [http://www.ncbi.nlm.nih.gov/pubmed/20472542 A publication]
+The Bio::BPWrapper module also include some useful methods which are not part of
+Bio::Perl.
+
+See [BioUtils](http://diverge.hunter.cuny.edu/labwiki/Bioutils) for
+more information.
+
+
+
+Each script, [`bioaln`](https://metacpan.org/pod/distribution/Bio-BPWrapper/bin/bioaln), [`biopop`](https://metacpan.org/pod/distribution/Bio-BPWrapper/bin/biopop), [`bioseq`](https://metacpan.org/pod/distribution/Bio-BPWrapper/bin/biopop) and [`biotree`](https://metacpan.org/pod/distribution/Bio-BPWrapper/bin/biotree) give shorter usage help when given command-line option `--help`. Manual-page help is also giving the option `--man`.
+
+Documentation is maintained in [this project's wiki](https://github.com/rocky/p5-bpwrapper/wiki).
+
+A help file with use cases is maintained at: http://diverge.hunter.cuny.edu/labwiki/Bioutils
+
+# Developers, Contact, Citation
+* Yözen Hernández
+* Pedro Pagan
+* Girish Ramrattan
+* Weigang Qiu, City University of New York, Hunter College (Correspondence: [weigang@genectr.hunter.cuny.edu)](mailto://weigang@genectr.hunter.cuny.edu))
+* If you find the tools useful, please cite: Y. Hernández, P. Pagan,  G. Ramrattan, & W.-G. Qiu. (2015). Bp-utils (Release 1.0): BioPerl-based command-line utilities for manipulating sequences, alignments, and phylogenetic trees. URL: https://github.com/bioperl/bp-utils.
