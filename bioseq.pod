@@ -169,6 +169,10 @@ Remove stop codons (e.g., PAML input)
 
 Print a brief help message and exit.
 
+=item --man
+
+Print the manual page and exit.
+
 =item --version, -V
 
 Print current release version of this command and exit.
