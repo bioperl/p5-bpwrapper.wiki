@@ -3,7 +3,7 @@
 =head1 NAME
 
 bioaln - L<Bio::Perl> Alignment utility wrappers for use L<Bio::AlignIO>,  L<Bio::SimpleAlign> and
-L<Bio::Align::Utilities> 
+L<Bio::Align::Utilities>
 
 =head1 SYNOPSIS
 
@@ -29,12 +29,12 @@ Wraps L<C<Bio::SimpleAlign-E<gt>average_percentage_identity()> | Bio::SimpleAlig
 
 Produced a bootstrapped alignment. Wrap Bio::Align::Utilities->bootstrap(). Note that only a single alignment is produced. To produce multiple bootstraped alignment, use BASH loop (see below)
 
-Here is an example in bash:   	 
+Here is an example in bash:
 
    # 10 bootstrapped alignments
    for i in {1..10}; do
       bioaln -b foo.aln > foo.boot-$i.aln;
-   done 
+   done
 
 =item --codon-view, -c
 
@@ -403,17 +403,15 @@ OUTPUT:
  Seq6                  VIEELKYEKAAEAFVPNISEDASGKIRLKLMSVKSYKMYN
                        **************:********** *******::***:*
 
-=item --third-sites, -T
+=item --select-third
 
 Generate an alignment of every-third (mostly synonymous) bases (assuming a CDS alignment).
 
-   bioaln -T <alignment_file>
-
-=item --uppercase, -U
+=item --uppercase
 
 Make an uppercase alignment.
 
-   bioaln -U <alignment_file>
+   bioaln --uppercase <alignment_file>
 
 =back
 
