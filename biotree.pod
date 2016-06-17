@@ -6,7 +6,7 @@ biotree - FASTA L<Bio::TreeIO> tools
 
 =head1 SYNOPSIS
 
-B<biotree> [options] <tree file>
+B<biotree> [options] [<tree file>]
 
 B<biotree> [C<-h> | C<--help> | --C<v> | C<--version> C<--man>]
 

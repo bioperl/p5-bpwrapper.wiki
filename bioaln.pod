@@ -7,7 +7,7 @@ L<Bio::Align::Utilities>
 
 =head1 SYNOPSIS
 
-B<bioaln> I<options> [I<file>]
+B<bioaln> I<options> [I<alignment_file>]
 
 B<bioaln> [C<-h> | C<--help> | --C<v> | C<--version> C<--man>]
 

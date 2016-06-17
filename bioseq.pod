@@ -6,7 +6,7 @@ bioseq - FASTA sequence utility based on L<Bio::Perl>
 
 =head1 SYNOPSIS
 
-B<bioseq> I<options> I<file>
+B<bioseq> I<options> [I<input_file>]
 
 B<bioseq> [C<-h> | C<--help> | --C<v> | C<--version> C<--man>]
 
