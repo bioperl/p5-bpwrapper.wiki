@@ -101,12 +101,6 @@ Remove branch lengths from tree.
 
 Prints all OTU's that are descended from the given internal node. If no node is provided, a complete list of all internal nodes and their descendents is returned instead (given in the order of "walking" through the tree from the root node).
 
-=item --version, -V
-
-Print current release version of bp-utils.
-
-Usage: bioseq -V
-
 =item --walk, -W 'otu'
 
 Walks along the tree starting from the specified OTU and prints the total distance traveled while reaching each other OTU. Does not count any segment more than once.
