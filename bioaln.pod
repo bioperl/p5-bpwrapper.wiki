@@ -212,7 +212,7 @@ Pick sequences based on their id. Option takes a comma-separated list of ids.
 
 =item --refseq, -r I<seqid>
 
-Change the reference sequence to be i<seq_id>. Wrap C<L<Bio::SimpleAlign>-E<gt>set_new_reference()>.
+Change the reference sequence to be i<seq_id>. Wraps L<C<Bio::SimpleAlign-E<gt>set_new_reference()> | L<Bio::SimpleAlign#set_new_reference>.
 
    bioaln --refseq 'seq_id' <alignment_file>
 
