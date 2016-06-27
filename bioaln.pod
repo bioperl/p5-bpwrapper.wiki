@@ -580,7 +580,7 @@ Yözen Hernández yzhernand at gmail dot com
 Levy Vargas <levy dot vargas at gmail dot com>
 
 =item  *
-L<Weigang Qiu | mailto:weigang@genectr.hunter.cuny.edu> (Maintainer)
+L<Weigang Qiu|mailto:weigang@genectr.hunter.cuny.edu> (Maintainer)
 
 =item *
 Rocky Bernstein
