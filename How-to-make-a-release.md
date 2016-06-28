@@ -20,7 +20,7 @@ to get the new version in.
 
 Check changes to documentation [on the wiki](https://github.com/rocky/p5-bpwrapper/wiki).
 
-Look especially in the `bioaln`, [[biopop]], [[bioseq]], and [[biotree]] pages.
+Look especially in the [[bioaln]], [[biopop]], [[bioseq]], and [[biotree]] pages.
 
 If that's okay, pull in the wiki doc into the corresponding command-line scripts:
 
