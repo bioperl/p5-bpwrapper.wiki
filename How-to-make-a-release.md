@@ -33,7 +33,6 @@ Now check the distribution:
 
 ```console
 
-  $ (cd util && perl ./update.pod) # pull in wiki updates
   $ make check
   $ make distcheck
 ```
