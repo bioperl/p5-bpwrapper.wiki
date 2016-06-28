@@ -38,11 +38,11 @@ a wrapper of BioPerl class L<Bio::Seq> with additional methods
 
 a wrapper of L<Bio::SimpleAlign> and additional methods)
 
-=item biopop
+=item L<biopop>
 
 a wrapper of L<Bio::PopGen> which can be converted from L<Bio::SimpleAlign> and additional methods
 
-=item biotree
+=item L<biotree>
 
 a wrapper of L<Bio::TreeIO>, L<Bio::Tree::Tree>, and L<Bio::Tree::Node> with additional methods
 
