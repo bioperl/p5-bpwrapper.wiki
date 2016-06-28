@@ -36,11 +36,11 @@ a wrapper of BioPerl class L<Bio::Seq> with additional methods
 
 =item L<bioaln>
 
-a wrapper of L<Bio::SimpleAlign> and additional methods)
+a wrapper of L<Bio::SimpleAlign> which inherits I<Bio::Seq> and additional methods)
 
 =item L<biopop>
 
-a wrapper of L<Bio::PopGen> which can be converted from L<Bio::SimpleAlign> and additional methods
+a wrapper of L<Bio::PopGen> which can be converted from L<Bio::SimpleAlign> and additional methods)
 
 =item L<biotree>
 
@@ -48,7 +48,7 @@ a wrapper of L<Bio::TreeIO>, L<Bio::Tree::Tree>, and L<Bio::Tree::Node> with add
 
 =back
 
-These utilities have been in development since Fall 2002 in Dr Weigang Qiu's lab at Hunter College of the City University of New York.
+These utilities have been in development since Fall 2002 in Dr. Weigang Qiu's lab at Hunter College of the City University of New York.
 
 We welcome and encourage all developers to contribute any BioPerl-based utilities to this repository.
 
