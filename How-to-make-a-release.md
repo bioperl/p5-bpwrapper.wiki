@@ -1,10 +1,16 @@
 # Update version number
 
+Get into the github repository directory:
+
+```console
+  $ cd ... /p5-bpwrapper
+```
 Check `$VERSION` in `lib/Bio/BPWrapper.pm`
 
 Then run:
 
 ```console
+
   $ perl ./Build.PL
 ```
 
@@ -12,8 +18,21 @@ to get the new version in.
 
 # Build distribution tarball
 
+Check changes to documentation [on the wiki](https://github.com/rocky/p5-bpwrapper/wiki).
+
+Look especially in the `bioaln`, `biopop`, `bioseq`, and `biotree` pages.
+
+If that's okay, pull in the wiki doc into the corresponding command-line scripts:
+
 ```console
 
+  $ (cd util && perl ./update.pod)
+
+Now check the distribution:
+
+```console
+
+  $ (cd util && perl ./update.pod) # pull in wiki updates
   $ make check
   $ make distcheck
 ```
@@ -21,10 +40,17 @@ to get the new version in.
 # Commit this
 
 ```console
-$ BPW_VERSION=1.02 # or whatever it says in lib/Bio/BPWrapper.pm
-$ git commit -m"Get ready for release $BPW_VERSION" . 
-$ git push
+$ BPW_VERSION=1.05 # or whatever it says in lib/Bio/BPWrapper.pm
+$ git commit -m"Get ready for release $BPW_VERSION" .
 ```
+
+# Make ChangeLog and update NEWS
+
+```console
+$ make ChangeLog
+```
+
+Update NEWS from ChangeLog.
 
 # Check goodness so far
 
@@ -38,13 +64,13 @@ short_name=$(basename $gh_dir)
 perl_list=$(perlbrew list | sed -e 's/[ *] perl-//')
 cd /tmp && rm -fr p5-bpwrapper; git clone $gh_dir
 cd /tmp/$short_name
-for perl in $perl_list ; do echo $perl; perlbrew use $perl && perl ./Build.PL >/dev/null ; ./Build && make check | grep '^Result:'; echo '---'; done
-cd $gh_dir # if desired
+for perl in $perl_list ; do echo $perl; perlbrew use $perl && perl ./Build.PL >/dev/null && ./Build && make check | grep '^Result:'; echo '---'; done
 ```
 
 # Build tarball and get it onto CPAN
 
 ```
+$ cd $gh_dir
 $ make dist
 ```
 
@@ -55,7 +81,7 @@ On the left-hand side is an upload button. That will allow you to choose a file 
 
 upload `/src/external-vcs/Bio-BPWrapper-${BPW_VERSION}.tar.gz`
 
-# Tag release: 
+# Tag release:
 ```console
 echo git tag release-${BPW_VERSION}
 git tag release-${BPW_VERSION}
