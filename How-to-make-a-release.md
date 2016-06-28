@@ -27,6 +27,7 @@ If that's okay, pull in the wiki doc into the corresponding command-line scripts
 ```console
 
   $ (cd util && perl ./update.pod)
+```
 
 Now check the distribution:
 
