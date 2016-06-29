@@ -2,28 +2,28 @@
 
 For those who are familiar with Perl testing this follows that and you can skip to the next section.
 
-We use standard the standard testing framework, specifically the L<Test::More> module. To run tests in perl you generally use the L<prove> command which with no arguments runs tests in the C<t/> directory underneath it. 
+We use standard the standard testing framework, specifically the L<Test::More> module. To run tests in perl you generally use the L<prove> command which with no arguments runs tests in the C<t/> directory underneath it.
 
 However you can specify specific files or directories to narrow what you want to run.
 
-If a test fails you can also use the C<--verbose> option. And you run C<perl> on each of the test programs or run that through a debugger like L<Devel::Trepan> to step investigate further. 
+If a test fails you can also use the C<--verbose> option. And you run C<perl> on each of the test programs or run that through a debugger like L<Devel::Trepan> to step investigate further.
 
-For compatibility, I also have a L<F<GNUMakefile>|https://github.com/rocky/p5-bpwrapper/blob/master/GNUmakefile> so you can run the test via the command C<make check>. It has L<remake-style comments|https://github.com/rocky/remake/wiki/Rake-tasks-for-gnu-make> so you can run C<remake --tasks> to get a list of the targets that you can run. 
+For compatibility, I also have a L<F<GNUMakefile>|https://github.com/bioperl/p5-wrapper/blob/master/GNUmakefile> so you can run the test via the command C<make check>. It has L<remake-style comments|https://github.com/rocky/remake/wiki/Rake-tasks-for-gnu-make> so you can run C<remake --tasks> to get a list of the targets that you can run.
 
-=head1 Structure of tests 
+=head1 Structure of tests
 
 Most of the tests work by running a L<Bio::BPWrapper> program with some set of options and makes sure that runs ok. Most of the time we compare the output with known good output. The subroutine C<run_bio_program()> in `t/Helper.pm` does this.
 
-However there some situations where output varies. For example random sampling of data will do this. In those cases, we run the program C<run_bio_program_nocheck()>.  
+However there some situations where output varies. For example random sampling of data will do this. In those cases, we run the program C<run_bio_program_nocheck()>.
 
-To simplify and reduce redundancy even further, we have even simpler calls to the C<run_bio_program> commands: C<test_noarg_opts()>, and C<test_one_arg_opts()>. 
+To simplify and reduce redundancy even further, we have even simpler calls to the C<run_bio_program> commands: C<test_noarg_opts()>, and C<test_one_arg_opts()>.
 
-C<test_noarg_opts()> takes a hash where each key is a long option name and the value is a descriptive message about the option name. It runs tests against all of the keys. The comparison output data is created based on the option name. 
+C<test_noarg_opts()> takes a hash where each key is a long option name and the value is a descriptive message about the option name. It runs tests against all of the keys. The comparison output data is created based on the option name.
 
 =head1 How to add a new test
 
 The tests broadly follow the L<Bio::BPWrapper> command name, e.g. C<bioaln>, C<bioseq>, etc. There is a file F<t/10test-<name>.t> which tests that command-line program. That is most likely where to add the test.
 
-Run the test by hand and capture the output to F<t/check-data>. Generally adding the extension F<.right> to the end of the filename and the filename begins with the command-line program name. For example L<F<t/check-data/bioaln-opt-aln-index.right>| https://github.com/rocky/p5-bpwrapper/blob/master/t/check-data/bioaln-opt-aln-index.right> checks running C<bioaln> using the C<--aln-index> option. 
+Run the test by hand and capture the output to F<t/check-data>. Generally adding the extension F<.right> to the end of the filename and the filename begins with the command-line program name. For example L<F<t/check-data/bioaln-opt-aln-index.right>| https://github.com/bioperl/p5-wrapper/blob/master/t/check-data/bioaln-opt-aln-index.right> checks running C<bioaln> using the C<--aln-index> option.
 
-L<Look in that directory|https://github.com/rocky/p5-bpwrapper/tree/master/t/check-data> for conventions on how things are named and do something similar. 
+L<Look in that directory|https://github.com/bioperl/p5-wrapper/tree/master/t/check-data> for conventions on how things are named and do something similar.

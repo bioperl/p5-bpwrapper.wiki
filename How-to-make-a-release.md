@@ -18,7 +18,7 @@ to get the new version in.
 
 # Build distribution tarball
 
-Check changes to documentation [on the wiki](https://github.com/rocky/p5-bpwrapper/wiki).
+Check changes to documentation [on the wiki](https://github.com/bioperl/p5-wrapper/wiki).
 
 Look especially in the [[bioaln]], [[biopop]], [[bioseq]], and [[biotree]] pages.
 
