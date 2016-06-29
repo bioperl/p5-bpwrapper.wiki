@@ -115,10 +115,10 @@ L<Bio::Restriction::Analysis-E<gt>cut()|https://metacpan.org/pod/Bio::Restrictio
 Replace sequence IDs with serial IDs I<n> characters long. The
 sequence is prefaced with a leading C<'S'>.
 
-For example using option C<--anonymize '5'> the first ID will be  S<S0001>.
+For example using option C<--anonymize '5'> the first ID will be  C<S0001>.
 
 A sed script file with a C<.sed> suffix that may be used with sed's
-'-f' argument. If the filename is C<->, the sed file is named
+C<-f> argument. If the filename is C<->, the sed file is named
 F<STDOUT.sed> instead. A message containing the sed filename is
 written to C<STDERR>.
 
