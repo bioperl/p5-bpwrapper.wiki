@@ -40,7 +40,7 @@ Now check the distribution:
 # Commit this
 
 ```console
-$ BPW_VERSION=1.05 # or whatever it says in lib/Bio/BPWrapper.pm
+$ BPW_VERSION=1.07 # or whatever it says in lib/Bio/BPWrapper.pm
 $ git commit -m"Get ready for release $BPW_VERSION" .
 ```
 
