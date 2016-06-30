@@ -26,7 +26,7 @@ If that's okay, pull in the wiki doc into the corresponding command-line scripts
 
 ```console
 
-  $ (cd util && perl ./update.pod)
+  $ (cd util && perl ./update_pod)
 ```
 
 Now check the distribution:
@@ -44,13 +44,19 @@ $ BPW_VERSION=1.05 # or whatever it says in lib/Bio/BPWrapper.pm
 $ git commit -m"Get ready for release $BPW_VERSION" .
 ```
 
-# Make ChangeLog and update NEWS
+# Make ChangeLog and update Changes file
 
 ```console
 $ make ChangeLog
 ```
 
-Update NEWS from ChangeLog.
+Update Changes file from ChangeLog.
+
+```console
+$ git commit --amend .
+$ git push
+```
+
 
 # Check goodness so far
 
