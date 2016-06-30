@@ -8,7 +8,7 @@ where we can immediately see the results and others can contribute.
 
 =begin html
 
-<a href="https://travis-ci.org/rocky/p5-bpwrapper"><img src="https://travis-ci.org/rocky/p5-bpwrapper.png"></a>
+<a href="https://travis-ci.org/bioperl/p5-wrapper"><img src="https://travis-ci.org/bioperl/p5-wrapper.png"></a>
 
 =end html
 
