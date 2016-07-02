@@ -40,7 +40,7 @@ Now check the distribution:
 # Commit this
 
 ```console
-$ BPW_VERSION=1.08 # or whatever it says in lib/Bio/BPWrapper.pm
+$ BPW_VERSION=1.10 # or whatever it says in lib/Bio/BPWrapper.pm
 $ git commit -m"Get ready for release $BPW_VERSION" .
 ```
 
@@ -65,18 +65,12 @@ Check Travis results.
 The below assumes that you have Bio::Perl already installed.
 
 ```console
-gh_dir=$(pwd)
-short_name=$(basename $gh_dir)
-perl_list=$(perlbrew list | sed -e 's/[ *] perl-//')
-cd /tmp && rm -fr p5-bpwrapper; git clone $gh_dir
-cd /tmp/$short_name
-for perl in $perl_list ; do echo $perl; perlbrew use $perl && perl ./Build.PL >/dev/null && ./Build && make check | grep '^Result:'; echo '---'; done
+source util/gh-test.sh
 ```
 
 # Build tarball and get it onto CPAN
 
 ```
-$ cd $gh_dir
 $ make dist
 ```
 
