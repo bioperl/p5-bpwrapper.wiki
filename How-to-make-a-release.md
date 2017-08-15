@@ -1,11 +1,43 @@
+# Update Documentation
+
+
+Look at https://metacpan.org/release/Bio-BPWrapper for any problems
+
+Look at file `Changes`,  compare with git log and update
+
+Merge whatever changes are in wiki into various pods. Most likely there will
+be no changes.
+
+To update in the other direction...
+
+Have `p5-bpwrapper` and `p5-bpwrapper.wiki` checked out under the same directory and
+run:
+
+     $ cd p5-bpwrapper/util
+     $ perl ./pod2wiki
+	 $ cd ../../p5-bpwrapper.wiki
+	 $ git commit -m 'Update wiki docs from Perl POD' .
+	 $ git push
+
+
 # Update version number
 
 Get into the github repository directory:
 
+Find version number in `lib/Bio/BPWrapper.pm`
+
 ```console
   $ cd ... /p5-bpwrapper
 ```
+
+```
 Check `$VERSION` in `lib/Bio/BPWrapper.pm`
+```
+
+update version and
+
+export VERSION=1.11 # or whatever it says
+
 
 Then run:
 
